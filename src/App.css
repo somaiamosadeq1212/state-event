@@ -1,0 +1,103 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ead695 0%, #f0c9bf 100%);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  transition: background 0.5s ease;
+}
+
+.login-btn {
+  padding: 12px 25px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.login-btn.login {
+  background-color: #4caf50;
+}
+
+.login-btn.logout {
+  background-color: #f44336;
+}
+
+.login-message {
+  margin-bottom: 30px;
+  font-size: 24px;
+  transition: opacity 0.5s ease;
+  color: hsl(0, 87%, 3%);
+}
+
+.fade-in {
+  opacity: 1;
+  color: #0f0f0f;
+}
+
+.fade-out {
+  opacity: 0.8;
+  color: #0f0f0f;
+}
+
+.counter-card {
+  backdrop-filter: blur(12px);
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+  min-width: 350px;
+  color: #fff;
+  margin-top: 20px;
+  transition: opacity 0.5s ease;
+}
+
+.count {
+  font-size: 50px;
+  margin: 20px 0;
+  color: #0f0f0f;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  margin: 10px;
+  padding: 12px 25px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  color: #0f0f0f;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.btn.increase { background-color: #4caf50; color: black; }
+.btn.decrease { background-color: #f44336; color: black;}
+.btn.reset { background-color: #2196f3; color: black;}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.counter-message {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  color: black;
+}
+
+.text{
+  color: black;
+}
